@@ -1,0 +1,87 @@
+    
+/*  INLINE
+
+    background-color: blue;
+    display: inline;
+    margin-left: 20px;
+    padding: 20px;
+
+    BORDER - STYLE
+
+    height: 500px;
+    width: 500px;
+    background-color: aqua;
+    border-top-width: 30px;
+    border-left-width: 30px;
+    border-bottom-width: 30px;
+    border-right-width: 30px; 
+
+    border-radius: 30px;
+
+    border-top-style: dotted;
+    border-bottom-style: dotted;
+    border-left-style: dotted;
+    border-right-style: dotted;
+    
+    border-top-color: blue;
+    border-bottom-color: blue;
+    border-left-color: blue;
+    border-right-color: blue;
+    
+    MARGIN - STYLE
+
+    height: 100px;
+    width: 400px;
+    background-color: blue;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    margin-left: 100px;
+    margin-right: 100px;
+    padding: 30px;
+
+    TEXT - STYLE
+
+    text-align: justify;
+    text-decoration: underline;
+    letter-spacing: normal;
+    text-transform: uppercase;
+    text-indent: 50px;
+    line-height: 20px;
+
+    
+    BACKGROUND - STYLE
+
+    background-color: aqua;
+    background-image: url(images/bike.jpg);
+    background-position: top;
+    background-repeat: no-repeat;
+    
+    
+    FONT-STYLE    
+
+    font-family: 'Times New Roman', Times, serif;
+    font-size: larger;
+    font-weight: 900;
+    font-style: italic;
+    font-variant:small-caps;
+
+
+    ul li:nth-child(odd){
+    color: aqua;
+    text-decoration: underline;
+    }
+    ul li:nth-child(even){
+        color: rgb(69, 26, 197);
+
+
+
+
+    .box{
+    height: 500px;
+    width: 500px;
+    background: -webkit-radial-gradient(bottom,red,green,gold);
+    
+}
+    }
+
+*/

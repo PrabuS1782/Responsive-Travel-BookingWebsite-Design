@@ -1,0 +1,61 @@
+header{
+    text-align: center;
+    background-color: antiquewhite;
+}
+
+#pro1{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    background-color: aliceblue;
+}
+#pro1>div{
+    text-align: center;
+    font-size: 30px;
+    padding: 20px;
+
+}
+#pro3{
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+#pro3>h2{
+    background-color: antiquewhite;
+}
+#pro3>option{
+    padding: 5px;
+    background-color: aqua;
+}
+
+#pro2{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    background-color: aliceblue;
+}
+#pro2>div{
+    text-align: justify;
+    font-size: 20px;
+    padding: 15px;
+    margin: 30px;
+    border: 1px solid rgb(71, 97, 71);
+}
+
+#pro4{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    margin-top: 80px;
+    margin-left: 25px;
+    text-align: center;
+    
+}
+#pro4>div>p{
+    text-align: justify;
+    margin-bottom: 70px;
+    padding: 30px;
+}
+
+footer{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    margin-top: 20px;
+    margin-left: 50px;
+}

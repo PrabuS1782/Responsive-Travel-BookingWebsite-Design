@@ -1,0 +1,59 @@
+body{
+    background-color: rgb(204, 189, 247);
+}
+header{
+    margin-left: auto;
+    text-align: center;
+}
+
+nav{
+    height: 60px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    background-color: antiquewhite;
+}
+    
+nav a:hover{
+    columns: red;
+}
+nav a{
+    margin-top: 20px;
+    text-decoration: none;
+}
+p{
+    text-align: center;
+    background-color: antiquewhite;
+    padding: 20px;
+}
+pre{
+    box-sizing: content-box;
+    height: 100px;
+    width: 100%;
+    font-size: 30px;
+    padding-top: 30px;
+    
+}
+
+#new{
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+#new >div{
+    text-align: center;
+    text-decoration: none;
+}
+#new div:hover{
+    text-decoration: underline;
+    color: aquamarine;
+}
+
+.new1{
+    font-size: 30px;
+}
+footer{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    margin-top: 40px;
+    margin-left: 200px;
+}

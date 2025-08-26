@@ -1,0 +1,42 @@
+
+body{
+    background-color: #f4deb4;
+}
+header{
+    text-align: center;
+    font-display: bold;
+    background-color:  #E8EB98;
+}
+nav ol li{
+    display: inline;
+    list-style-type: none;
+    margin-left: 100px;
+    padding: 20px;
+}
+nav ol li:hover{
+    color: blue;
+}
+#pro1{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    margin-top: 80px;
+    margin-left: 25px;
+    text-align: center;
+    
+}
+h2{
+    text-decoration: underline;
+}
+#pro1>div>p{
+    text-align: justify;
+    margin-bottom: 70px;
+    padding: 30px;
+}
+
+
+footer{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    margin-top: 40px;
+    margin-left: 200px;
+}

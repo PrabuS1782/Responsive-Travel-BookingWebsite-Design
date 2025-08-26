@@ -1,0 +1,67 @@
+h1{
+    text-align: center;
+}
+p{
+    text-align: justify;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-indent: 50px;
+    line-height: 30px;
+    letter-spacing: 10px;
+}
+.new1{
+    height: 100px;
+    width: 10%;
+    background-color: aqua;
+    text-align: center;
+    border: 5px solid red;
+}
+
+#id1{
+    height: 300px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    background-color: rgb(226, 165, 43);
+}
+#id2{
+    height: 300px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-end;
+    background-color: blueviolet;
+}
+#id3{
+    height: 300px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    background-color: rgb(67, 226, 43);
+}
+#id4{
+    height: 300px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: space-around;
+    background-color: rgb(226, 43, 43);
+}
+#id5{
+    height: 300px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: space-between;
+    background-color: rgb(12, 136, 232);
+}
+#id6{
+    height: 300px;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: stretch;
+    background-color: rgb(226, 43, 171);
+}
+

@@ -1,0 +1,34 @@
+
+body{
+    background-color: black;
+}
+#div1{
+    margin-top: 100px;
+    color: white;
+    text-align: center;
+    background-color: purple;
+}
+
+#div2{
+    height: 100px;
+    width: 300px;
+    background-color: white;
+    margin-left: 530px;
+}
+
+.bt1{
+    margin-top: 10px;
+    padding: 10px 100px;
+}
+
+.bt2{
+    margin-top: 10px;
+    padding: 10px 100px;
+    background-color: black;
+    color: white;
+}
+
+footer{
+    margin-top: 200px;
+    text-align: center;
+}

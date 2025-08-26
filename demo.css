@@ -1,0 +1,49 @@
+h1,h2{
+    color: white;
+}
+header{
+    text-align: center;
+}
+#new{
+    text-align: center;
+}
+body{
+    background-color: black;
+}
+h3,h4{
+    color: gray;
+}
+.inp1{
+    text-align: left;
+    
+}
+.inp2{
+    height: 500px;
+    width: 500px;
+    text-align: left;
+    float: right;
+}
+select{
+    color: white;
+    background-color: black;
+    width: 50%;
+    height: 25px;
+}
+button{
+    margin-top: 10px;
+    padding: 10px;
+    background-color: blue;
+    color: white;
+}
+
+table{
+    color: white;
+    margin-top: 20px;
+}
+.nam1{
+    width: 100%;
+   
+}
+td,th{
+    color:white;
+}

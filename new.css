@@ -1,0 +1,22 @@
+h1{
+    text-align: center;
+}
+
+/* p{
+    text-align: justify;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: oblique;
+    font-weight: 300;
+    font-size: medium;
+} */
+
+/* p{
+    background-color: aqua;
+    background-image:url(images/download.jpg)
+} */
+
+div{
+    height: 300px;
+    width: 500px;
+    background-color: blue;
+}
